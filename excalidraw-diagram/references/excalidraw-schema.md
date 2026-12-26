@@ -188,12 +188,12 @@ To connect arrows to shapes:
 {
   "type": "arrow",
   "startBinding": {
-    "elementId": "source-shape-id",
+    "elementId": "rect0001",
     "focus": 0,
     "gap": 5
   },
   "endBinding": {
-    "elementId": "target-shape-id",
+    "elementId": "rect0002",
     "focus": 0,
     "gap": 5
   }
